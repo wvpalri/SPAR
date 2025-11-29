@@ -1,0 +1,95 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./css.css">
+</head>
+
+<body>
+
+  <div class="header all">
+    <div class="logo">
+      <img src="img/spar.jpg" class="logo-img" />
+      <input type="text" placeholder=" Найти товар... " class="logo-input" />
+    </div>
+    <div class="catalog">
+      <button class="catalog-btn" id="catalogToggle">☰ Каталог</button>
+      <div class="menu-item">
+        <img src="./img/сердце.jpg" alt="избранное" class="heart" /> <br />
+        </span>
+        <br>
+        <span> Избранное </span>
+      </div>
+      <div class="menu-item">
+        <img src="./img/kors.jpg" alt="корзина" class="cart" id="cartBtn" />
+        <div class="menu-item" style="position: relative;">
+          <span id="cartCount"
+            style="position:absolute; top:-5px; right:-10px; background:red; color:white; border-radius:50%; padding:2px 6px; font-size:14px; display:none;">0</span>
+          <br />
+          <span> Корзина </span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="product all">
+    <div class="pro"> 
+      <!-- <div class="pro-card">
+          <img src="img/sut.jpg" class="pro-img" />
+          <p class="pro-title">Lorem, ipsum.</p>
+          <span class="pro-price"> 150 сом </span>
+          <span class="pro-gramm"> 150 gr </span>
+          <button class="pro-btn">В корзину</button>
+        </div> -->
+    </div>
+  </div>
+
+    
+  <div class="catalog-menu" id="catalogMenu">
+    <ul>
+      <li>Фрукты и овощи</li>
+      <li>Молочные продукты</li>
+      <li>Хлеб и выпечка</li>
+      <li>Напитки</li>
+      <li>Мясо и рыба</li>
+    </ul>
+  </div>
+
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+      <span class="close-cart" id="closeCart"> &times </span>
+      <h2>Ваша корзина</h2>
+      <ul id="cartItems"></ul>
+      <p id="cartTotal">Итого: 0 сом</p>
+    </div>
+  </div>
+
+  <div class="footer all">
+    <h1>
+      Мы рады представить вам наше удобное приложение, <br />
+      которое сделает ваш шопинг еще более приятным. <br />
+      Все, что вам нужно, теперь под рукой!
+    </h1>
+    <div class="footer-bottom">
+      <div class="footer1">
+        <img src="./img/spar.jpg" class="footer-img" />
+      </div>
+      <div class="footer2">
+        <p>+996 (501) 910660</p>
+      </div>
+      <div class="footer3">
+        <a href=""><img src="img/instagram.jpg" alt="" /> </a>
+        <a href=""><img src="img/facebook.jpg" alt="" /> </a>
+        <a href=""><img src="img/vots.jpg" alt="" /> </a>
+      </div>
+    </div>
+  </div>
+  <script src="./bek.js"></script>
+  <script src="main.js"></script>
+
+</body>
+
+</html>
